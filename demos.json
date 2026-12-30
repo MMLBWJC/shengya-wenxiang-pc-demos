@@ -2,11 +2,12 @@
     {
         "slug":  "resume-builder",
         "title":  "简历 Builder",
-        "version":  "v152",
-        "sourceFile":  "简历 Builder 原型 v152.html",
-        "updatedAt":  "2026-12-30 09:38:48",
+        "version":  "v153",
+        "sourceFile":  "简历 Builder 原型 v153.html",
+        "updatedAt":  "2026-12-30 16:10:18",
         "url":  "https://mmlbwjc.github.io/shengya-wenxiang-pc-demos/resume-builder/",
         "history":  [
+                        "v153",
                         "v152"
                     ]
     }
